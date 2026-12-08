@@ -101,3 +101,7 @@ system:
         version: 1.3.2
     argocd:
         version: 3.6.2
+    gh:
+        version: 2.106.1
+    glab:
+        version: 1.136.0

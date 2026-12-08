@@ -202,3 +202,11 @@ system:
         # @schema {"enum": [null, "3.6.2", "3.5.8", "3.4.14", "2.14.21"]}
         # @option {"label": "ArgoCD version"}
         version: ~
+    gh:
+        # @schema {"enum": [null, "2.106.1"]}
+        # @option {"label": "GitHub cli version"}
+        version: ~
+    glab:
+        # @schema {"enum": [null, "1.136.0"]}
+        # @option {"label": "GitLab cli version"}
+        version: ~

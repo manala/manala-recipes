@@ -184,3 +184,13 @@ system:
     argocd:
         version: {{ .Vars.system.argocd.version | toYaml }}
     {{- end }}
+
+    {{- if .Vars.system.gh.version }}
+    gh:
+        version: {{ .Vars.system.gh.version | toYaml }}
+    {{- end }}
+
+    {{- if .Vars.system.glab.version }}
+    glab:
+        version: {{ .Vars.system.glab.version | toYaml }}
+    {{- end }}
