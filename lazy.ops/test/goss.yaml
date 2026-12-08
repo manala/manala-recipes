@@ -290,3 +290,13 @@ command:
     exit-status: 0
     stdout:
       - "argocd: v{{ .Vars.system.argocd.version }}"
+  # GitHub cli
+  gh --version:
+    exit-status: 0
+    stdout:
+      - gh version {{ .Vars.system.gh.version }}
+  # GitLab cli
+  glab --version:
+    exit-status: 0
+    stdout:
+      - glab {{ .Vars.system.glab.version }}

@@ -128,6 +128,12 @@ plugins=(
 {{- if .Vars.system.argocd.version }}
   argocd
 {{- end }}
+{{- if .Vars.system.gh.version }}
+  gh
+{{- end }}
+{{- if .Vars.system.glab.version }}
+  glab
+{{- end }}
   zsh-autosuggestions
   zsh-syntax-highlighting
 )
