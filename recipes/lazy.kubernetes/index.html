@@ -119,7 +119,7 @@ EOF</span>
 <pre class="code-multiline language-shell"><code class="language-shell" id="847088f9201e66940020a657d621efcc"><span class="token function">make</span> <span class="token function">sh</span> <span class="token assign-left variable">DIR</span><span class="token operator">=</span>/etc <span class="token operator">&lt;&lt;&lt;</span> <span class="token builtin class-name">pwd</span>
 /etc</code></pre>
 <p>Expose a container port 4321 on localhost:1234</p>
-<pre class="code-multiline language-shell"><code class="language-shell" id="736b31682c3b6fc023f7f9aca6ac0f9d"><span class="token function">make</span> <span class="token function">sh</span> <span class="token assign-left variable">PORT</span><span class="token operator">=</span><span class="token number">1234</span>:4321
+<pre class="code-multiline language-shell"><code class="language-shell" id="8dd0e876ef42f165b54430a18d3fb9f1"><span class="token function">make</span> <span class="token function">sh</span> <span class="token assign-left variable">PORT</span><span class="token operator">=</span><span class="token number">127.0</span>.0.1:1234:4321
 kubectl <span class="token parameter variable">--namespace</span> <span class="token punctuation">[</span>namespace<span class="token punctuation">]</span> port-forward <span class="token parameter variable">--address</span> <span class="token number">0.0</span>.0.0 service/<span class="token punctuation">[</span>service<span class="token punctuation">]</span> <span class="token number">4321</span>:<span class="token punctuation">[</span>port<span class="token punctuation">]</span></code></pre>
 <h3 id="makefile">Makefile<a href="#makefile" class="anchor"></a></h3>
 <p>One of the first directive of your project's Makefile should be to include manala recipe <code class="code-inline" id="b67911656ef5d18c4ae36cb6741b7965">Makefile</code></p>
@@ -211,7 +211,7 @@ Client Version: <span class="token punctuation">..</span>.</code></pre>
         </article>
     </section>
 
-    <time datetime="2026-12-09T09:47:51+00:00">Last modified: December 9, 2026 09:47</time>
+    <time datetime="2026-12-09T09:58:58+00:00">Last modified: December 9, 2026 09:58</time>
         </div>
 
         <footer class="footer">
