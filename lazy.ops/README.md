@@ -41,7 +41,7 @@ make sh DIR=/etc <<< pwd
 Expose a container port 4321 on localhost:1234
 ```shell
 make sh PORT=1234:4321
-kubectl --namespace [namespace] port-forward --address 0.0.0.0 svc/[service] 4321:[port]
+kubectl --namespace [namespace] port-forward --address 0.0.0.0 service/[service] 4321:[port]
 ```
 
 ### Makefile
