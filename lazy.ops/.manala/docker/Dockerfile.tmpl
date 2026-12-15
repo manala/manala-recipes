@@ -392,6 +392,19 @@ COPY --chmod=755 bin/vault-token-helper /usr/local/bin/
 
 {{ end -}}
 
+{{ $kopia := .Vars.system.kopia -}}
+{{ if $kopia.version -}}
+# Kopia
+RUN <<EOF
+curl -sSLf "https://github.com/kopia/kopia/releases/download/v{{ $kopia.version }}/kopia-{{ $kopia.version }}-linux-{{ include "arch_map" (dict "amd64" "x64" "arm64" "arm64") }}.tar.gz" \
+    | bsdtar -xvf - -C /usr/local/bin --strip-components=1 "kopia-{{ $kopia.version }}-linux-{{ include "arch_map" (dict "amd64" "x64" "arm64" "arm64") }}/kopia"
+# Oh My Zsh plugin
+mkdir /usr/local/share/oh-my-zsh/custom/plugins/kopia
+kopia --completion-script-zsh > /usr/local/share/oh-my-zsh/custom/plugins/kopia/kopia.plugin.zsh
+EOF
+
+{{ end -}}
+
 {{ $rclone := .Vars.system.rclone -}}
 {{ if $rclone.version -}}
 # Rclone
