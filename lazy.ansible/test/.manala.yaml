@@ -49,9 +49,9 @@ system:
             - molecule-plugins==26.11.0
             - molecule-plugins[docker]==26.11.0
     terraform:
-        version: 1.17.2
+        version: 1.17.3
     aws:
-        version: 2.42.1
+        version: 2.43.5
         config: |
             [profile test]
     gcloud:
