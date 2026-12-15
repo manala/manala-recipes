@@ -31,7 +31,7 @@ system:
     nginx:
         version: 1.28
     php:
-        version: 8.3
+        version: 8.4
         extensions:
             - bcmath
     nodejs:
