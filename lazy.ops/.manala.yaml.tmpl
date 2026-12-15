@@ -131,6 +131,11 @@ system:
         # token_helper: true
     {{- end }}
 
+    {{- if .Vars.system.kopia.version }}
+    kopia:
+        version: {{ .Vars.system.kopia.version | toYaml }}
+    {{- end }}
+
     {{- if .Vars.system.rclone.version }}
     rclone:
         version: {{ .Vars.system.rclone.version | toYaml }}

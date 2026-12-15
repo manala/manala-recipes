@@ -232,6 +232,11 @@ command:
     exit-status: 0
     stdout:
       - Vault v{{ .Vars.system.vault.version }}
+  # Kopia
+  kopia --version:
+    exit-status: 0
+    stdout:
+      - {{ .Vars.system.kopia.version }}
   # Rclone
   rclone version:
     exit-status: 0

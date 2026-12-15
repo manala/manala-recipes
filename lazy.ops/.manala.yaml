@@ -154,6 +154,10 @@ system:
         version: ~
         # @schema {"type": "boolean"}
         token_helper: false
+    kopia:
+        # @schema {"enum": [null, "0.23.1"]}
+        # @option {"label": "Kopia version"}
+        version: ~
     rclone:
         # @schema {"enum": [null, "1.76.0"]}
         # @option {"label": "Rclone version"}

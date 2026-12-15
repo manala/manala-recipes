@@ -75,6 +75,8 @@ system:
     vault:
         version: 2.2.2
         token_helper: true
+    kopia:
+        version: 0.23.1
     rclone:
         version: 1.76.0
     openstack:

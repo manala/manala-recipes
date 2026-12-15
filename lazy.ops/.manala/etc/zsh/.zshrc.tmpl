@@ -107,6 +107,9 @@ plugins=(
 {{- if .Vars.system.vault.version }}
   vault
 {{- end }}
+{{- if .Vars.system.kopia.version }}
+  kopia
+{{- end }}
 {{- if .Vars.system.rclone.version }}
   rclone
 {{- end }}
